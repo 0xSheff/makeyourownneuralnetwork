@@ -1,3 +1,4 @@
 /mnist_dataset/mnist_test.csv
 /mnist_dataset/mnist_train.csv
 /confusion_matrix.png
+/pytorch_results/
