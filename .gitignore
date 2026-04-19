@@ -6,3 +6,4 @@
 /hw_results/
 __pycache__/
 *.pyc
+sktime_analysis/results/
