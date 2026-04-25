@@ -7,3 +7,8 @@
 __pycache__/
 *.pyc
 sktime_analysis/results/
+tmp/
+emotion_classification/goEmotions/
+emotion_classification/imdb_dataset/
+emotion_classification/imdb_scores.csv
+emotion_classification/imdb_mapped.csv
