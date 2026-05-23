@@ -12,3 +12,5 @@ emotion_classification/goEmotions/
 emotion_classification/imdb_dataset/
 emotion_classification/imdb_scores.csv
 emotion_classification/imdb_mapped.csv
+audio_processing_asr/data/
+audio_processing_asr/features.csv
