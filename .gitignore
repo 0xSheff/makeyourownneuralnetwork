@@ -1,0 +1,17 @@
+/mnist_dataset/mnist_test.csv
+/mnist_dataset/mnist_train.csv
+/confusion_matrix.png
+/pytorch_results/
+/hw_images/
+/hw_results/
+__pycache__/
+*.pyc
+sktime_analysis/results/
+tmp/
+emotion_classification/goEmotions/
+emotion_classification/imdb_dataset/
+emotion_classification/imdb_scores.csv
+emotion_classification/imdb_mapped.csv
+audio_processing_asr/data/
+audio_processing_asr/features.csv
+diffusion_models/models/
